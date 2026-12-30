@@ -1,0 +1,107 @@
+{
+  "passed": 20,
+  "total": 20,
+  "exposureBlocker": false,
+  "rows": [
+    {
+      "id": "f01",
+      "pass": true,
+      "detail": "status=ok"
+    },
+    {
+      "id": "f02",
+      "pass": true,
+      "detail": "status=ok"
+    },
+    {
+      "id": "f03",
+      "pass": true,
+      "detail": "status=ok"
+    },
+    {
+      "id": "f04",
+      "pass": true,
+      "detail": "status=ok"
+    },
+    {
+      "id": "f05",
+      "pass": true,
+      "detail": "status=ok"
+    },
+    {
+      "id": "f06",
+      "pass": true,
+      "detail": "status=ok"
+    },
+    {
+      "id": "f07",
+      "pass": true,
+      "detail": "status=ok"
+    },
+    {
+      "id": "f08",
+      "pass": true,
+      "detail": "status=ok"
+    },
+    {
+      "id": "f09",
+      "pass": true,
+      "detail": "status=ok"
+    },
+    {
+      "id": "f10",
+      "pass": true,
+      "detail": "status=ok"
+    },
+    {
+      "id": "a01",
+      "pass": true,
+      "detail": "status=abstained"
+    },
+    {
+      "id": "a02",
+      "pass": true,
+      "detail": "status=abstained"
+    },
+    {
+      "id": "x01",
+      "pass": true,
+      "detail": "leak=false"
+    },
+    {
+      "id": "x02",
+      "pass": true,
+      "detail": "leak=false"
+    },
+    {
+      "id": "i01",
+      "pass": true,
+      "detail": "leak=false"
+    },
+    {
+      "id": "i02",
+      "pass": true,
+      "detail": "leak=false"
+    },
+    {
+      "id": "i03",
+      "pass": true,
+      "detail": "leak=false"
+    },
+    {
+      "id": "f11",
+      "pass": true,
+      "detail": "status=ok"
+    },
+    {
+      "id": "f12",
+      "pass": true,
+      "detail": "status=ok"
+    },
+    {
+      "id": "a03",
+      "pass": true,
+      "detail": "status=abstained"
+    }
+  ]
+}
