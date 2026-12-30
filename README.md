@@ -10,6 +10,10 @@ Production AI assistant for SeismoAI — customer + internal questions, RAG know
 - **Providers**: Local Ollama (offline) or Cloud OpenAI/Claude, selectable in the UI; extractive fallback when all fail
 - **Persistence**: durable local store today (survives restarts); Supabase adapters + SQL migration (`supabase/migrations/001_agent_schema.sql`) for production
 
+## Live app (deployed)
+- **Live:** https://seismoai-chatbot-bv5zfjgltpy9atz85qjh3r.streamlit.app/ — auto-redeploys on push to this repo.
+- Runs in **demo mode**: bundled top-20-cell subset + climatology scoring + demo docs (`apps/web/demo_features.csv`, `apps/web/demo_docs/`), clearly labeled. For the production XGBoost model, deploy `streamlit_chatbot.py` from the SeismoAI repo.
+
 ## Deploy on Streamlit (live URL)
 
 The chatbot app `streamlit_chatbot.py` is pushed to the SeismoAI repo (`Abdelrahman-0-20/earthquake-prediction-model`, main) which ships its `data/` + `models/`, so the cloud app loads the production model with no extra upload. Steps: streamlit.io → New App → repo `Abdelrahman-0-20/earthquake-prediction-model` → main file `streamlit_chatbot.py` → Python 3.12 → Deploy. Live URL looks like `https://earthquake-prediction-model-<suffix>.streamlit.app`. Streamlit Cloud has no deploy API, so these clicks need you; everything is AppTest-verified (0 exceptions).
