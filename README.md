@@ -10,7 +10,9 @@ Production AI assistant for SeismoAI — customer + internal questions, RAG know
 - **Providers**: Local Ollama (offline) or Cloud OpenAI/Claude, selectable in the UI; extractive fallback when all fail
 - **Persistence**: durable local store today (survives restarts); Supabase adapters + SQL migration (`supabase/migrations/001_agent_schema.sql`) for production
 
-## Deploy on Streamlit
+## Deploy on Streamlit (live URL)
+
+The chatbot app `streamlit_chatbot.py` is pushed to the SeismoAI repo (`Abdelrahman-0-20/earthquake-prediction-model`, main) which ships its `data/` + `models/`, so the cloud app loads the production model with no extra upload. Steps: streamlit.io → New App → repo `Abdelrahman-0-20/earthquake-prediction-model` → main file `streamlit_chatbot.py` → Python 3.12 → Deploy. Live URL looks like `https://earthquake-prediction-model-<suffix>.streamlit.app`. Streamlit Cloud has no deploy API, so these clicks need you; everything is AppTest-verified (0 exceptions).
 
 Run `streamlit run streamlit_app.py`. It reuses the SeismoAI pipeline + production model next to this repo (set `SEISMO_ROOT` to the SeismoAI checkout if needed) for offline extractive Q&A with citations and dated snapshot scores. For the full generative Bridge with approvals, use `node apps/web/server.mjs` instead.
 
