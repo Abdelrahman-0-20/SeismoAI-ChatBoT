@@ -1,0 +1,18 @@
+{
+  "name": "@seismo/agent",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node test/run-all.ts",
+    "typecheck": "tsc --noEmit",
+    "evals": "node evals/run-evals.ts"
+  },
+  "dependencies": {
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2",
+    "@types/node": "^22.10.2"
+  }
+}
