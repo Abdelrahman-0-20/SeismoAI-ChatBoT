@@ -1,0 +1,10 @@
+node_modules/
+.npm-cache/
+__pycache__/
+.pytest_cache/
+data/approvals.json
+data/published-docs.json
+.env
+.env.local
+debug-*.mjs
+verify-*.mjs
