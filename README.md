@@ -10,6 +10,10 @@ Production AI assistant for SeismoAI — customer + internal questions, RAG know
 - **Providers**: Local Ollama (offline) or Cloud OpenAI/Claude, selectable in the UI; extractive fallback when all fail
 - **Persistence**: durable local store today (survives restarts); Supabase adapters + SQL migration (`supabase/migrations/001_agent_schema.sql`) for production
 
+## Deploy on Streamlit
+
+Run `streamlit run streamlit_app.py`. It reuses the SeismoAI pipeline + production model next to this repo (set `SEISMO_ROOT` to the SeismoAI checkout if needed) for offline extractive Q&A with citations and dated snapshot scores. For the full generative Bridge with approvals, use `node apps/web/server.mjs` instead.
+
 ## Run
 
 ```
@@ -31,7 +35,11 @@ cd ../web && node test/run-all.ts       # 3 render tests
 python -m pytest services/predictor/test_predictor.py -q  # 4 predictor tests
 ```
 
-## Plan & design
+## Screenshots
+
+![Bridge home with copilot, forecast card, radar and logs](docs/screenshots/bridge-home.png)
+
+More captures can be dropped into `docs/screenshots/` (same folder) and linked here.
 - Full implementation plan: `docs/superpowers/plans/2026-12-30-ai-agent-rag.md` (Milestones A→C)
 - Design brief (space theme, emotions, RTL): `design and prompt/`
 - Scientific stance: probabilities, not predictions. Earthquake alerts are out of scope.
