@@ -6,7 +6,7 @@ Production AI assistant for SeismoAI â€” answers customer + internal questi
 
 > **Live demo (Bridge UI):** https://seismoai-chatbot-bv5zfjgltpy9atz85qjh3r.streamlit.app/
 
-## âœ¨ Why build it this way?
+## ¨ Why build it this way?
 
 | Question every chatbot must answer | This repo's answer |
 |---|---|
@@ -29,7 +29,7 @@ flowchart LR
   ORCH --> U
 ```
 
-## š€ Quick start
+## € Quick start
 
 ```bash
 # Terminal 1 â€” predictor service (port 8000). Needs the SeismoAI checkout (SEISMO_ROOT) with data/ + models/.
@@ -56,7 +56,7 @@ docs/           Implementation plan Â· screenshots
 streamlit_app.py  Streamlit Cloud deployment (demo mode fallback built in)
 ```
 
-## âœ Verified
+##  Verified
 
 | Suite | Result |
 |---|---|
@@ -78,7 +78,7 @@ streamlit_app.py  Streamlit Cloud deployment (demo mode fallback built in)
 - Keys stay on the **server**; the model never decides its own permissions
 - Internal docs are **invisible to public sessions** (tested, release-blocking)
 
-## š Docs
+##  Docs
 
 - Full implementation plan: `docs/superpowers/plans/2026-12-30-ai-agent-rag.md` (Milestones A â† C)
 - One-page summary: `SUMMARY.md`
